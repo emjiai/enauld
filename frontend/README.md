@@ -30,7 +30,7 @@ frontend/
 ├── Contact.html                    # Standalone contact page
 ├── public/                         # Favicon and section images (favicon.ico, enuald_1.jpg, ngozi.jpg)
 ├── image/
-│   ├── gallery/                    # Carousel images gal_1.jpg … gal_10.jpg
+│   ├── gallery/                    # Carousel images gal_1.webp … gal_11.webp
 │   │   └── descriptions.json       # Editable per-image captions shown in the click-to-zoom modal
 │   └── <slug>.jpg                  # Optional per-project images (named after a project slug)
 ├── video/                          # Optional per-project videos (video/<slug>.mp4)

@@ -71,6 +71,7 @@ window.ENAULD_GLOBE = {
     sz: { name: "Eswatini", lat: -26.5, lng: 31.5, region: "southern-africa" },
     ye: { name: "Yemen", lat: 15.6, lng: 48.5, region: "middle-east" },
     om: { name: "Oman", lat: 21.5, lng: 56, region: "middle-east" },
+    ps: { name: "Occupied Palestinian Territory", lat: 31.9, lng: 35.2, region: "middle-east" },
     cn: { name: "China", lat: 35.9, lng: 104.2, region: "asia" },
     mm: { name: "Myanmar", lat: 21.9, lng: 95.9, region: "asia" },
     la: { name: "Laos", lat: 19.9, lng: 102.5, region: "asia" },

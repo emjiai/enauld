@@ -5,6 +5,8 @@
 
 
 Date from - Date to	Location	Agency / Company	Position	Description
+September 2026 – Ongoing	Occupied Palestinian Territory	World Health Organization / ENAULD	Evaluation Team Lead	Real-Time Evaluation of WHO’s Response in the Occupied Palestinian Territory (OPT), 2023–2026
+This real-time evaluation assesses the World Health Organization’s response to the health crisis in the occupied Palestinian territory from 2023 to 2026, covering Gaza and the West Bank, including East Jerusalem. Combining qualitative and quantitative evidence with stakeholder perspectives, it examines WHO’s contribution to emergency health care, essential services, coordination, medical evacuation and health system resilience, with particular attention to equity and inclusion. The evaluation will provide timely findings and practical recommendations to strengthen the ongoing response, inform recovery planning and guide WHO’s future strategic priorities.
 May 2026 - Ongoing	Algeria 	World Food Programme / Konterra	Evaluation Team Lead	Evaluation of Nutrition integration in WFP’s intervention - Tindouf refugee camps, Algeria from 2019 to 2025
 Activities: Overall coordination of the evaluation, stakeholder management and responsible for the submission of good quality deliverables. Development of Evaluation methodology and protocol including tools. Support of in-country research team during data collection. Data analysis; Drafting of inception, draft and final reports. The project is in the inception phase.
 April 2026 – Ongoing 	38 countries
