@@ -6,8 +6,25 @@
    globe modal and on the project page.
    `countries` is the ISO 3166-1 alpha-2 join key into globe-data.js; `location` stays the
    human-readable display string. Keep the two in step when adding a project.
+   `images` is optional: [{ src, alt }]. Use it when the alt text should differ from the project
+   title; without it the project page looks for image/<slug>.* files.
    Full details transcribed from projects.md. */
 window.ENAULD_PROJECTS = [
+  {
+    slug: "who-opt-real-time-evaluation",
+    period: "September 2026 – Ongoing",
+    location: "Occupied Palestinian Territory (Gaza and the West Bank, including East Jerusalem)",
+    countries: ["ps"],
+    agency: "World Health Organization / ENAULD",
+    agencyFull: "World Health Organization / ENAULD",
+    position: "Evaluation Team Lead",
+    images: [
+      { src: "image/gallery/gal_11.webp", alt: "Women and children seated in a circle during a group discussion" }
+    ],
+    title: "Real-time evaluation of WHO's response in the Occupied Palestinian Territory (OPT), 2023–2026",
+    summary: "Assessing WHO's response to the health crisis in Gaza and the West Bank, including East Jerusalem.",
+    description: "This real-time evaluation assesses the World Health Organization’s response to the health crisis in the occupied Palestinian territory from 2023 to 2026, covering Gaza and the West Bank, including East Jerusalem. Combining qualitative and quantitative evidence with stakeholder perspectives, it examines WHO’s contribution to emergency health care, essential services, coordination, medical evacuation and health system resilience, with particular attention to equity and inclusion. The evaluation will provide timely findings and practical recommendations to strengthen the ongoing response, inform recovery planning and guide WHO’s future strategic priorities."
+  },
   {
     slug: "wfp-tindouf-nutrition",
     period: "May 2026 – Ongoing",

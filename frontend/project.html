@@ -204,6 +204,13 @@
     }
 
     (async function loadImages() {
+      // Images listed in the data need no lookup, so they also work over file://
+      if (Array.isArray(project.images) && project.images.length) {
+        gallery.innerHTML = project.images.map((img) =>
+          `<img src="${esc(img.src)}" alt="${esc(img.alt)}" loading="lazy" decoding="async">`).join('');
+        imageCard.classList.remove('hidden');
+        return;
+      }
       const found = [];
       const single = await tryLoad(project.slug);
       if (single) found.push(single);
